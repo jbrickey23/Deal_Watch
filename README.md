@@ -16,6 +16,7 @@ Current canonical watch keys:
 - `Deal_Watch:Fishing:WorkerRod`
 - `Deal_Watch:Fishing:StradicReel`
 - `Deal_Watch:Hat:SweatbandMachine`
+- `Deal_Watch:Computing:HybridPC`
 
 Broad labels such as `Fishing`, `Hat`, `Worker`, or `Machine` are organizational terms or historical shorthand, not complete watch identifiers.
 
@@ -29,6 +30,9 @@ Shimano Stradic FM 1000- and 2500-size reel targets, with exact SKU, delivered-p
 
 ### Hat:SweatbandMachine
 Purpose-built, convertible, and sleeper machinery evaluated against whether it can sew a leather sweatband into a formed felt hat.
+
+### Computing:HybridPC
+Intel compact desktop replacement; compare bundles, DIY and prebuilts against the authoritative WATCHLIST.md requirements. Findings ledger: `COMPUTING_PC_LISTINGS.md`.
 
 The separately discussed felt-hat acquisition/upcycling watch is inactive. If activated, its intuitive key is `Hat:FeltHat`.
 
