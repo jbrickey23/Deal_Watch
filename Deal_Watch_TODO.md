@@ -1,5 +1,10 @@
 # Deal_Watch — TODO
 
+## Reconciliation checkpoint — 2026-12-02
+
+FDW-TODO-001 and FDW-TODO-003 remain OPEN: repeated incomplete scans and missing durable writes Nov 26–Dec 1 documented in [reconciliation record](RUN_HISTORY/2026-12-02-Fishing-Reconciliation.md). Verify source access and write/readback on next run. DW-TODO-006 remains OPEN: suppress routine no-deal notifications and verify automation behavior; no schedule change implied.
+
+
 Canonical list of unfinished, blocked, waiting, or deferred work. IDs are never reused.
 
 Legacy `FDW-*` IDs are preserved as stable historical identifiers. New task IDs use the `DW-*` prefix.
