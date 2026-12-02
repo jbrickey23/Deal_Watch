@@ -1,5 +1,10 @@
 # Deal_Watch — Fishing Watch History
 
+## 2026-12-02 — Retrospective reconciliation (not a market scan)
+
+See [reconciliation record](RUN_HISTORY/2026-12-02-Fishing-Reconciliation.md) for missing Nov 26–Dec 1 runs. Last verified durable report checked: [Nov 25](RUN_HISTORY/2026-11-25-Fishing.md). ST1000HGFM #406418756536 $192 shipped cached; used Canal ST2500HGFM $200 before shipping, 4/10 fit; assorted HMG #276900591127 $99.99 target variant unverified. Subsequent chat-only cached prices and Rod Locker counts are not current verified observations. No new alert or listing lifecycle transition established.
+
+
 This is the durable ledger for `Deal_Watch:Fishing:WorkerRod` and `Deal_Watch:Fishing:StradicReel`. New entries must label the applicable canonical watch key. It is not intended to contain every search result; preserve items that matter for future comparison, status tracking, or deal-rule calibration.
 
 Newest observations first.
