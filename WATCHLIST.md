@@ -25,7 +25,7 @@ Named priority families include Shimano Expride, Zodias, Cumara, Crucial, Poison
 Current owned / anchor state:
 - **Procured:** Fenwick HMG Walleye `HMGW72ML-FS-2` — owned Worker benchmark; do not keep searching for ordinary duplicates.
 - Fenwick Eagle Walleye `EGLW70ML-FS-2` — value baseline around $99.95 new and a comparison point for overlap/return decisions.
-- **Owned / KEEP:** Fenwick Eagle Walleye `EGLW66M-FS-2` — 6'6", Medium, Fast, 2-piece, 6-12 lb, 1/8-3/4 oz; primary compact Medium spinning slot with incoming Stradic `C2500S`. The owned GX2 `USGXSP662M` remains backup/rough-duty. Avoid ordinary duplicates of the HMG Worker or this Medium slot; surface a rod only for a genuinely different presentation, material upgrade, or exceptional backup value.
+- **Owned / KEEP:** Fenwick Eagle Walleye `EGLW66M-FS-2` — 6'6", Medium, Fast, 2-piece, 6-12 lb, 1/8-3/4 oz; primary compact Medium spinning slot with acquired Stradic `C2500S`. The owned GX2 `USGXSP662M` remains backup/rough-duty. Avoid ordinary duplicates of the HMG Worker or this Medium slot; surface a rod only for a genuinely different presentation, material upgrade, or exceptional backup value.
 
 ## Watch — Fishing:StradicReel
 
@@ -35,7 +35,7 @@ Mission: maintain a compact-spinning-reel acquisition watch anchored by the owne
 
 Current state:
 - **Procured:** Stradic 1000HG / `ST1000HGFM` class — owned and preferred as the size/feel benchmark; ordinary additional 1000-size listings are no longer alerts unless exceptional backup value.
-- **Procured / in transit:** JDM Shimano 23 Stradic `C2500S` (UPC `4969363045805`) — intended Fenwick Eagle `EGLW66M-FS-2` pairing. Ordinary duplicate C2500S listings should no longer alert unless they are exceptional backup/spare value.
+- **Procured / in use:** JDM Shimano 23 Stradic `C2500S` (UPC `4969363045805`) — intended Fenwick Eagle `EGLW66M-FS-2` pairing. Ordinary duplicate C2500S listings should no longer alert unless they are exceptional backup/spare value.
 - **Future compact-reel opportunities:** prioritize materially different or clearly superior compact-body C2000/C2500-class reels, with JDM models explicitly in scope. Priority families include Vanford C2500S/C2500SXG, Twin Power C2000/C2500 compact variants, Vanquish compact variants, and comparable Daiwa FC/LT compact models such as Caldia FC LT2000S/LT2500S and Luvias LT2000S/LT2500S.
 - Favor reels that retain roughly 1000-size body feel while adding a 43–44 mm spool, useful 5–8 lb mono / PE 0.6–1.0 capacity, moderate-to-high retrieve, and low weight.
 - Shallow-spool JDM models are acceptable and often preferred for braid-to-leader or light mono/fluoro; do not penalize shallow capacity unless it is inadequate for the intended freshwater role.
