@@ -1,6 +1,10 @@
 # Deal_Watch:Computing:HybridPC — Listings
 
-Active watch. No verified listings recorded yet. See WATCHLIST.md for requirements and historical price benchmarks.
+## 2026-12-02 — Current acquisition checkpoint
+
+User-confirmed: Newegg combo 4891937 acquired Dec 1 for $369.99 before tax: Intel Core Ultra 7 270K Plus BX80768270K, Gigabyte Z890 AORUS ELITE WIFI7 ICE full ATX, Rosewill five-heat-pipe air cooler. Super Flower Zillion FG 850W SF-850Z12FG acquired Dec 2 for $69.99 before tax. Total $439.98 before tax. Exclude these components and replacement prebuilts from active search. Remaining: compatible airflow ATX case, 1TB NVMe, 64GB desktop DDR5 (2x32 preferred); reuse existing 1TB SATA SSD, defer discrete GPU. Buy other qualified parts independently of RAM timing. Report active remaining parts in simple Item | direct buy link | price | BUY/WAIT | brief note table, retaining still-valid BUY options. Resolve compatibility, seller and stock evidence before BUY; do not invent destination checkout. Prior price/requirements records below are historical where superseded.
+
+Active watch. Historical observations follow; current acquisition checkpoint takes precedence. See WATCHLIST.md for requirements and historical price benchmarks.
 
 ## 2026-11-29 evening PT — Computing:HybridPC
 - STILL AVAILABLE (previously surfaced in chat): Newegg combo 4891937 https://www.newegg.com/Product/ComboDealDetails?ItemList=Combo.4891937 — direct page today explicitly lists in stock, $369.99, sold/shipped by Newegg, limit 2, expires Dec 5. CPU BX80768270K + Gigabyte Z890 AORUS ELITE WIFI7 ICE, individual displayed prices $269.99+$249.99 = $519.98, $149.99 savings. Advertised free Rosewill FROSTMAX 360 AIO; not required or valued as cash. Shipping/tax to 98053 not confirmed. Board official specs https://www.gigabyte.com/Motherboard/Z890-AORUS-ELITE-WIFI7-ICE/sp confirm ATX, 4 DDR5 slots up to 256GB, 4 SATA, 4 M.2, standard ATX power, DP/TB4, Q-Flash Plus. Exact minimum CPU BIOS and RAM QVL not established. Strong component value, not new alert; no fully qualified build.
