@@ -1,5 +1,9 @@
 # Deal_Watch — Hat:SweatbandMachine Listings
 
+## 2026-12-02 — Reconciliation checkpoint
+
+Watch remains active for separately requested runs. No confirmed machine purchase or new verified listing recovered. September listings are historical observations, not current availability. No new automation authorized. Felt-hat upcycling remains inactive; steamer and foil-stamp tools are separate from sweatband sewing.
+
 Canonical watch key: `Deal_Watch:Hat:SweatbandMachine`
 
 ## Mission
