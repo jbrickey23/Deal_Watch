@@ -170,7 +170,7 @@ Reel reference images are tracked in `REEL_IMAGES.md` and mirrored under `assets
 **Keep / replace / unsure:** KEEP
 
 ### Shimano 23 Stradic C2500S JDM
-**Status:** ORDERED / in transit — user confirmed purchase 2026-09-26  
+**Status:** OWNED / in use — purchase confirmed 2026-09-26; subsequent conversation confirms use for trolling with 8 lb mono (Nov 2).  
 **Model:** 23 Stradic `C2500S`  
 **UPC:** `4969363045805` — confirmed by user  
 **Type:** Spinning reel  
@@ -183,7 +183,7 @@ Reel reference images are tracked in `REEL_IMAGES.md` and mirrored under `assets
 **Spool:** compact/shallow C2500-class, 44 mm — manufacturer specification previously verified  
 **Intended role:** compact general-purpose Medium spinning reel; larger functional spool without conventional full-size 2500 bulk  
 **Pairing:** Fenwick Eagle Walleye `EGLW66M-FS-2` — intended pairing  
-**Keep / replace / unsure:** KEEP / incoming  
+**Keep / replace / unsure:** KEEP  
 **Notes:** Purchased after evaluating compact/JDM alternatives. Treat the owned Stradic 1000HG as the light/finesse benchmark and the 23 Stradic C2500S as the compact Medium/general-purpose counterpart.
 
 ### Pflueger President PRES20 spinning reel
