@@ -28,7 +28,8 @@ Read, in this order:
 10. `HAT_MACHINE_LISTINGS.md`
 11. `REEL_IMAGES.md`
 12. `FISHING_INVENTORY.md`
-13. `Deal_Watch_New_Chat_Bootstrap_Prompt.md`
+13. `COMPUTING_PC_LISTINGS.md`
+14. `Deal_Watch_New_Chat_Bootstrap_Prompt.md`
 
 Then tell me concisely:
 1. the current authoritative project state;
@@ -48,6 +49,7 @@ Active canonical watches:
 - `Deal_Watch:Fishing:WorkerRod`
 - `Deal_Watch:Fishing:StradicReel`
 - `Deal_Watch:Hat:SweatbandMachine`
+- `Deal_Watch:Computing:HybridPC`
 
 The possible felt-hat acquisition/upcycling watch remains a separately scoped future domain and is not active.
 
@@ -64,7 +66,15 @@ Domain records:
 
 Select the requested canonical watch key before searching. Apply only its rules and label findings with that key. Do not blend Fishing and Hat:SweatbandMachine findings into one run or ledger.
 
-## Current continuation
+## Current continuation — December 2 checkpoint
+
+## 2026-12-02 — Current acquisition checkpoint
+
+User-confirmed: Newegg combo 4891937 acquired Dec 1 for $369.99 before tax: Intel Core Ultra 7 270K Plus BX80768270K, Gigabyte Z890 AORUS ELITE WIFI7 ICE full ATX, Rosewill five-heat-pipe air cooler. Super Flower Zillion FG 850W SF-850Z12FG acquired Dec 2 for $69.99 before tax. Total $439.98 before tax. Exclude these components and replacement prebuilts from active search. Remaining: compatible airflow ATX case, 1TB NVMe, 64GB desktop DDR5 (2x32 preferred); reuse existing 1TB SATA SSD, defer discrete GPU. Buy other qualified parts independently of RAM timing. Report active remaining parts in simple Item | direct buy link | price | BUY/WAIT | brief note table, retaining still-valid BUY options. Resolve compatibility, seller and stock evidence before BUY; do not invent destination checkout. Prior price/requirements records below are historical where superseded.
+
+Fishing daily and HybridPC hourly condition watches are enabled; prompts updated Dec 2. Fishing records every run and suppresses routine notifications. Hat watch is on demand. Older continuation text below is historical.
+
+## Historical continuation
 
 The latest continuation focus is **owned Fishing inventory and the `EGLW66M-FS-2` keep/return decision**. Read `FISHING_INVENTORY.md` and the 2026-09-26 session handoff in `Deal_Watch_Context.md` first for the current corrections and open questions. `Deal_Watch:Hat:SweatbandMachine` remains active for a separately requested run. When that watch is requested, search exact-purpose machines plus convertible and sleeper industrial machines, including cylinder-arm, post-bed, off-the-arm/free-arm, upholstery, leather, canvas, shoe-repair, shop-liquidation, and used-industrial-dealer sources.
 
