@@ -1,5 +1,12 @@
 # Deal_Watch — Context
 
+## 2026-12-02 — Current acquisition checkpoint
+
+User-confirmed: Newegg combo 4891937 acquired Dec 1 for $369.99 before tax: Intel Core Ultra 7 270K Plus BX80768270K, Gigabyte Z890 AORUS ELITE WIFI7 ICE full ATX, Rosewill five-heat-pipe air cooler. Super Flower Zillion FG 850W SF-850Z12FG acquired Dec 2 for $69.99 before tax. Total $439.98 before tax. Exclude these components and replacement prebuilts from active search. Remaining: compatible airflow ATX case, 1TB NVMe, 64GB desktop DDR5 (2x32 preferred); reuse existing 1TB SATA SSD, defer discrete GPU. Buy other qualified parts independently of RAM timing. Report active remaining parts in simple Item | direct buy link | price | BUY/WAIT | brief note table, retaining still-valid BUY options. Resolve compatibility, seller and stock evidence before BUY; do not invent destination checkout. Prior price/requirements records below are historical where superseded.
+
+Fishing daily and HybridPC hourly automation prompts updated successfully Dec 2; schedules unchanged. Fishing condition-watch delivery and durable execution remain to be validated on next actual run. Hat:SweatbandMachine remains on-demand; no purchase confirmed. C2500S is now in use, not in transit; remaining inventory specifications unresolved. Project UI name/instructions not verified or modified.
+
+
 ## Current fishing handoff — 2026-12-02
 
 Read [reconciliation record](RUN_HISTORY/2026-12-02-Fishing-Reconciliation.md) before the next fishing run. Nov 26–Dec 1 daily history was missing; partial/incomplete reports are preserved as retrospective evidence, not fresh searches. Keep both fishing watches active under existing post-procurement rules. Routine no-deal notifications are explicitly unwanted. Durable run records are still required. Computing:HybridPC is also active per README and WATCHLIST; do not use older fishing-only scope statements to override those files.
