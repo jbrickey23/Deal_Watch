@@ -1,6 +1,10 @@
 # Deal_Watch — Context
 
-## 2026-12-02 — Current acquisition checkpoint
+## 2026-12-03 — Current HybridPC acquisition checkpoint
+
+User confirmed the Fractal Design Meshify C case (FD-CA-MESH-C-BKO-TG) and MSI SPATIUM M470 PRO 1TB NVMe SSD (SM470PN1TB) acquired, inferred from the immediately preceding BUY items. Actual paid amounts are unconfirmed; $439.98 is the previously confirmed pre-tax subtotal for CPU, motherboard, cooler and PSU. Only 64GB desktop DDR5 remains active, preferably a 2×32GB kit. Continue used/open-box and donor RAM searches.
+
+## 2026-12-02 — Previous acquisition checkpoint
 
 User-confirmed: Newegg combo 4891937 acquired Dec 1 for $369.99 before tax: Intel Core Ultra 7 270K Plus BX80768270K, Gigabyte Z890 AORUS ELITE WIFI7 ICE full ATX, Rosewill five-heat-pipe air cooler. Super Flower Zillion FG 850W SF-850Z12FG acquired Dec 2 for $69.99 before tax. Total $439.98 before tax. Exclude these components and replacement prebuilts from active search. Remaining: compatible airflow ATX case, 1TB NVMe, 64GB desktop DDR5 (2x32 preferred); reuse existing 1TB SATA SSD, defer discrete GPU. Buy other qualified parts independently of RAM timing. Report active remaining parts in simple Item | direct buy link | price | BUY/WAIT | brief note table, retaining still-valid BUY options. Resolve compatibility, seller and stock evidence before BUY; do not invent destination checkout. Prior price/requirements records below are historical where superseded.
 
