@@ -97,3 +97,7 @@ Old chats can be deleted only after important decisions, listings, source findin
 Do not recreate project initialization. Do not treat unchanged or previously rejected listings as new. Do not claim a source was searched when it was inaccessible or not searched.
 
 ---
+
+
+## 2026-12-03 — HybridPC execution repair
+For `Deal_Watch:Computing:HybridPC`, use [HYBRIDPC_RUNBOOK.md](HYBRIDPC_RUNBOOK.md), [HYBRIDPC_STATE.md](HYBRIDPC_STATE.md), and [HYBRIDPC_COVERAGE.md](HYBRIDPC_COVERAGE.md). These specialize execution and bounded retrieval; WATCHLIST and latest user-confirmed acquisition decisions remain authoritative. Preserve full ledger history without emitting it into model context. Public applicable shipping evidence may qualify a BUY without personal checkout access; never invent delivered cost. User approved execution repairs and updates; schedule and unrelated watches unchanged. Full market execution validation remains outstanding.
