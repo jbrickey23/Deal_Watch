@@ -218,3 +218,10 @@ The fishing domain should prioritize `garage-find` style opportunities: underval
 
 ## 2026-12-03 — HybridPC execution repair
 For `Deal_Watch:Computing:HybridPC`, use [HYBRIDPC_RUNBOOK.md](HYBRIDPC_RUNBOOK.md), [HYBRIDPC_STATE.md](HYBRIDPC_STATE.md), and [HYBRIDPC_COVERAGE.md](HYBRIDPC_COVERAGE.md). These specialize execution and bounded retrieval; WATCHLIST and latest user-confirmed acquisition decisions remain authoritative. Preserve full ledger history without emitting it into model context. Public applicable shipping evidence may qualify a BUY without personal checkout access; never invent delivered cost. User approved execution repairs and updates; schedule and unrelated watches unchanged. Full market execution validation remains outstanding.
+
+
+## DW-DEC-020 — Limit active HybridPC acquisition to RAM
+
+**Date:** 2026-12-03
+
+User confirmed the Fractal Design Meshify C case (FD-CA-MESH-C-BKO-TG) and MSI SPATIUM M470 PRO 1TB NVMe SSD (SM470PN1TB) acquired, inferred from the immediately preceding BUY items. Actual paid amounts are unconfirmed; $439.98 is the previously confirmed pre-tax subtotal for CPU, motherboard, cooler and PSU. Only 64GB desktop DDR5 remains active, preferably a 2×32GB kit. Continue used/open-box and donor RAM searches.
