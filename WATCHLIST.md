@@ -125,7 +125,11 @@ Target ZIP **98053**, approximately **500-mile radius** where supported. Shippin
 
 Fully qualified: `Deal_Watch:Computing:HybridPC`
 
-## 2026-12-03 — Current HybridPC acquisition checkpoint
+## 2026-12-03 — Current HybridPC RAM target
+
+User authorized 32GB (matched 2×16GB) desktop DDR5 as the active HybridPC search. Use 288-pin non-ECC unbuffered DIMMs and verify exact model compatibility with the Z890 AORUS ELITE WIFI7 ICE. Consider new, used/open-box and donor options. 64GB is a historical comparison for this run; the prior $400 working figure was for 64GB and is not a new 32GB threshold.
+
+## 2026-12-03 — HybridPC case and SSD acquisition checkpoint
 
 User confirmed the Fractal Design Meshify C case (FD-CA-MESH-C-BKO-TG) and MSI SPATIUM M470 PRO 1TB NVMe SSD (SM470PN1TB) acquired, inferred from the immediately preceding BUY items. Actual paid amounts are unconfirmed; $439.98 is the previously confirmed pre-tax subtotal for CPU, motherboard, cooler and PSU. Only 64GB desktop DDR5 remains active, preferably a 2×32GB kit. Continue used/open-box and donor RAM searches.
 
