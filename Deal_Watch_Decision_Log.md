@@ -225,3 +225,10 @@ For `Deal_Watch:Computing:HybridPC`, use [HYBRIDPC_RUNBOOK.md](HYBRIDPC_RUNBOOK.
 **Date:** 2026-12-03
 
 User confirmed the Fractal Design Meshify C case (FD-CA-MESH-C-BKO-TG) and MSI SPATIUM M470 PRO 1TB NVMe SSD (SM470PN1TB) acquired, inferred from the immediately preceding BUY items. Actual paid amounts are unconfirmed; $439.98 is the previously confirmed pre-tax subtotal for CPU, motherboard, cooler and PSU. Only 64GB desktop DDR5 remains active, preferably a 2×32GB kit. Continue used/open-box and donor RAM searches.
+
+
+## DW-DEC-021 — Set the active HybridPC target to 2×16GB DDR5
+
+**Date:** 2026-12-03
+
+User authorized 32GB (matched 2×16GB) desktop DDR5 as the active HybridPC search. Use 288-pin non-ECC unbuffered DIMMs and verify exact model compatibility with the Z890 AORUS ELITE WIFI7 ICE. Consider new, used/open-box and donor options. 64GB is a historical comparison for this run; the prior $400 working figure was for 64GB and is not a new 32GB threshold.
